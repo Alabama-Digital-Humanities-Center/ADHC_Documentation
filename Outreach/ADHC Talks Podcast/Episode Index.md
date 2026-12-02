@@ -1,6 +1,6 @@
 # Episode Index
 
-**Playlist URL:** https://www.youtube.com/playlist?list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin
+**Playlist URL:** [https://www.youtube.com/playlist?list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin](https://www.youtube.com/playlist?list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin)
 
 ## [ADHC Talks Amanda Koh](https://www.youtube.com/watch?v=GfsOs5Bc5bI&list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin&index=1)
 
@@ -60,25 +60,25 @@ Episode 3.1 features an interview with Art Historian Dr. Jennifer Feltman about 
 
 Recorded: February 2024 | Duration: 41:31
 
-Episode 3.2 features an interview with Historian Dr. Jenny Shaw about the work of The University of Alabama’s Taskforce on Slavery and Civil Rights, and their collaborative  project  entitled The History of Enslaved People at UA, 1828-1865. 
+Episode 3.2 features an interview with Historian Dr. Jenny Shaw about the work of The University of Alabama’s Taskforce on Slavery and Civil Rights, and their collaborative  project  entitled The History of Enslaved People at UA, 1828-1865.
 
 ## Ep. 3.3 [ADHC Talks Podcast: A Conversation with Kathleen Lewis (Graduate Student Spotlight)](https://www.youtube.com/watch?v=2Ksnw04ccbA&list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin&index=11)
 
 Recorded: March 28, 2024 | Duration: 40:13
 
-Episode 3.3 features an interview with Kathleen Lewis about her dissertation project, Queer Recomposition. Kathleen is a doctoral candidate in the Composition and Rhetoric in English Studies program in the Department of English. Her research uses new materialism to explore recomposition and circulation of the Pride flag on the social media platform Tumblr.   
+Episode 3.3 features an interview with Kathleen Lewis about her dissertation project, Queer Recomposition. Kathleen is a doctoral candidate in the Composition and Rhetoric in English Studies program in the Department of English. Her research uses new materialism to explore recomposition and circulation of the Pride flag on the social media platform Tumblr.
 
 ## Ep. 3.4 [ADHC Talks Podcast: A Conversation with Lauren Cardon](https://www.youtube.com/watch?v=TGoaqDENaEQ&list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin&index=12)
 
 Recorded: March 8, 2024 | Duration: 52:37
 
-Episode 3.4 features an interview with Lauren Cardon about a TimelineJS project her students completed for EN 361 American Counternarratives (literature).Cardon is joined by an undergraduate student who served as a project leader during the course. 
+Episode 3.4 features an interview with Lauren Cardon about a TimelineJS project her students completed for EN 361 American Counternarratives (literature).Cardon is joined by an undergraduate student who served as a project leader during the course.
 
 ## Ep. 5.1 [ADHC Talks Podcast: A Conversation with Jeff Turner](https://www.youtube.com/watch?v=dy_Mofqutzc&list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin&index=13)
 
 Recorded: March 21, 2025 | Duration: 1:07:26
 
-Episode 5.1 features an interview with Jeff Turner. Jeff is Associate Professor in the Department of Religious Studies at The University of Alabama. His expertise lies in Digital Humanities, American Religious History, and Migration, and his research traces the ways that migrants, immigration inspectors, and policymakers constructed religion at the U.S. border in the late nineteenth and early twentieth centuries. 
+Episode 5.1 features an interview with Jeff Turner. Jeff is Associate Professor in the Department of Religious Studies at The University of Alabama. His expertise lies in Digital Humanities, American Religious History, and Migration, and his research traces the ways that migrants, immigration inspectors, and policymakers constructed religion at the U.S. border in the late nineteenth and early twentieth centuries.
 
 ## Ep. 5.2 [ADHC Talks Podcast: A Conversation with Vincent Scalfani](https://www.youtube.com/watch?v=N8cuaH6DJGs&list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin&index=14)
 
@@ -90,7 +90,7 @@ Episode 5.2 features an interview with Dr. Vincent Scalfani. Vincent serves as
 
 Recorded: Not Specified | Duration: 37:06
 
-Episode 5.3 features an interview with Aidan Miles-Jamison. Aidan is an MA Student in Art History at the University of Alabama and works at the intersection of fandom and scholarship in Boys Love Manga. 
+Episode 5.3 features an interview with Aidan Miles-Jamison. Aidan is an MA Student in Art History at the University of Alabama and works at the intersection of fandom and scholarship in Boys Love Manga.
 
 ## Ep. 5.4 [ADHC Talks: A Conversation with Amber Buck about Computers and Composition Digital Press](https://www.youtube.com/watch?v=IgBANE2yrKE&list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin&index=15)
 
