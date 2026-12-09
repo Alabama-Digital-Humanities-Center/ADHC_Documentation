@@ -1,6 +1,5 @@
-plugins:
-  - jekyll-relative-links
 theme: just-the-docs
+nav_enabled: true
 relative_links:
   enabled: true
   collections: true
