@@ -1,3 +1,8 @@
+---
+title: How to Clear the YMC Project Gallery Cache
+parent: Wordpress
+---
+
 # How to Clear the YMC Project Gallery Cache
 
 Learn how to refresh your project gallery data by clearing the term cache in the WordPress dashboard. This guide provides quick steps to ensure your latest updates and changes are properly reflected on your site.

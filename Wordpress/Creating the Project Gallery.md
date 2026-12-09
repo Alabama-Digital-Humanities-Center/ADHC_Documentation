@@ -1,3 +1,8 @@
+---
+title: How To Configure And Retrieve YMC Filter Shortcodes
+parent: Wordpress
+---
+
 # How To Configure And Retrieve YMC Filter Shortcodes
 
 Learn how to navigate the YMC Filter settings within your WordPress dashboard to customize post and filter layouts. This guide also explains how to locate and copy the necessary shortcodes to integrate your configured grids seamlessly.

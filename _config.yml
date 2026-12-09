@@ -12,3 +12,12 @@ defaults:
       type: "pages"
     values:
       layout: "default"
+collections:
+  test:
+    permalink: "/:collection/:path/"
+    output: true
+just_the_docs:
+  collections:
+    test:
+      name: Test
+      nav_fold: true
