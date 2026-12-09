@@ -1,3 +1,7 @@
+---
+title: Episode Index
+---
+
 # Episode Index
 
 **Playlist URL:** [https://www.youtube.com/playlist?list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin](https://www.youtube.com/playlist?list=PLQGtErv9cRum8SNyKW-U19PTPnRy8zbin)
