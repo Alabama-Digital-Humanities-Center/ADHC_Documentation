@@ -2,11 +2,10 @@ title: ADHC Documentation
 theme: just-the-docs
 logo: "/Images/ADHC-Logo-Landscape.jpg"
 nav_enabled: true
+color_scheme: dark
 relative_links:
   enabled: true
   collections: true
-include:
-  - README.md
 defaults:
   - scope:
       path: ""
