@@ -1,6 +1,6 @@
 ---
 title: Episode Index
-layout: default
+parent: ADHC Talks Podcast
 ---
 
 # Episode Index

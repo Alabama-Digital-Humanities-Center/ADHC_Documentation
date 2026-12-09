@@ -1,8 +1,8 @@
 ---
-title: Importing CSV Data Into Omeka S
+title: Using the CSV Import Module
 ---
 
-# Importing CSV Data Into Omeka S
+# Using the CSV Import Module
 
 This guide provides a comprehensive walkthrough for configuring and executing CSV imports into Omeka S. Learn how to map your data fields and resource templates effectively to streamline your collection management process.
 
