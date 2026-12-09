@@ -1,3 +1,8 @@
+---
+title: How To Create A New Taxonomy In WordPress Using ACF
+parent: Wordpress
+---
+
 # How To Create A New Taxonomy In WordPress Using ACF
 #### [Made by Alabama Digital Humanities Center with Scribe](https://scribehow.com/o/Q5Aaj_WQQLSLiZKvgOpJpw/viewer/How_To_Create_A_New_Taxonomy_In_WordPress_Using_ACF__iRxL615-SWGlTx9QelMj0g)
 Learn how to efficiently manage custom content categorization by adding a new taxonomy to your WordPress site. This guide walks you through the Advanced Custom Fields settings to help you organize your posts effectively.

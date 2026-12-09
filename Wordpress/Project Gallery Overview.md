@@ -1,4 +1,9 @@
-# Project Overview
+---
+title: Project Gallery Overview
+parent: Wordpress
+---
+
+# Project Gallery Overview
 ## [Alabama Digital Humanities Center Project Gallery](https://adhc.lib.ua.edu/gallery)
 The Alabama Digital Humanities Center (ADHC) Project Gallery serves as a centralized showcase of digital scholarship, research initiatives, and collaborative projects developed by faculty, students, and staff at the University of Alabama. The gallery highlights diverse methodologies and interdisciplinary topics across the humanities, providing public access to ongoing and completed digital projects.
 
