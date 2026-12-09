@@ -1,3 +1,8 @@
+---
+title: Digitorium 2017 Plenary
+parent: Plenary
+---
+
 # Digitorium 2017 Plenary
 
 It is our pleasure and privilege to host 3 plenary sessions at Digitorium 2017, including 2 formal presentations and our first live plenary brainstorming session on virtual reality!

@@ -1,3 +1,10 @@
+---
+title: Digitorium 2015 CFP
+parent: CFP
+---
+
+# Digitorium 2015 CFP
+
 [Call For Proposals: Digitorium DH Conference]([url](https://groups.google.com/g/humanist-listserv-rss/c/uMyJ2GeAoCk))
 
 Event: Digitorium Digital Humanities Conference

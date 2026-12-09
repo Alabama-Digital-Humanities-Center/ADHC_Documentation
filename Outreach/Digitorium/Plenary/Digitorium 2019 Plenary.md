@@ -1,3 +1,8 @@
+---
+title: Digitorium 2019 Plenary
+parent: Plenary
+---
+
 # Digitorium 2019 Plenary
 
 Dr. Sarah Ketchley. University of Washington

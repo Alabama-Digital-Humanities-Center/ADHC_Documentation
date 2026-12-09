@@ -1,3 +1,8 @@
+---
+title: Digitorium 2026 Schedule
+parent: Schedule
+---
+
 # Digitorium 2026 Schedule
 
 ## Thursday | Sept. 10

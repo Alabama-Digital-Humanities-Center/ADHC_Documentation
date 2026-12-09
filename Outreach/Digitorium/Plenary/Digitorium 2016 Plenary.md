@@ -1,3 +1,8 @@
+---
+title: Digitorium 2016 Plenary
+parent: Plenary
+---
+
 # Digitorium 2016 Plenary
 
 We are fortunate in welcoming Professor Thomas H. Luxon of Dartmouth College as our plenary speaker for Digitorium 2016.

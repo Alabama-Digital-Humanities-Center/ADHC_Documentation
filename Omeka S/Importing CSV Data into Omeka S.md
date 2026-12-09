@@ -1,5 +1,6 @@
 ---
 title: Using the CSV Import Module
+parent: Omeka S
 ---
 
 # Using the CSV Import Module

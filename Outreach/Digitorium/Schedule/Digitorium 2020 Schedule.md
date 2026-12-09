@@ -1,3 +1,8 @@
+---
+title: Digitorium 2020 Schedule
+parent: Schedule
+---
+
 # Digitorium 2020 Schedule
 
 ## Thursday | Oct. 1

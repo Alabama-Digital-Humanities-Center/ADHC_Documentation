@@ -1,3 +1,8 @@
+---
+title: Digitorium 2016 Schedule
+parent: Schedule
+---
+
 # Digitorium 2016 Schedule
 
 ## Thursday | March 3

@@ -1,3 +1,8 @@
+---
+title: Digitorium 2020 Plenary
+parent: Plenary
+---
+
 # Digitorium 2020 Plenary
 
 Dr. Lauren Klein, Emory University

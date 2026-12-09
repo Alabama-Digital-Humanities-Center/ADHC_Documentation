@@ -1,3 +1,10 @@
+---
+title: Digitorium 2026 CFP
+parent: CFP
+---
+
+# Digitorium 2026 CFP
+
 # In 2026, Digitorium is focused on the theme of Preserve.
 In 2026, Digitorium is focused on the theme of Preserve. As Digital Humanists, we engage in so many levels of preservation, and we want to make space to explore and document that work. Digital Humanities is a field committed to uncovering and preserving culture and society that is hidden. Sometimes hidden means time, as in ancient artifacts being unearthed and digitally preserved. Sometimes hidden means marginalized, as in documenting experiences and events outside of the mainstream archive. Preservation is a foundational value that facilitates access to artifacts and stories that are otherwise in danger of extinction.
 

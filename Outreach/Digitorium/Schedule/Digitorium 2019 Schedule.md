@@ -1,3 +1,8 @@
+---
+title: Digitorium 2019 Schedule
+parent: Schedule
+---
+
 # Digitorium 2019 Schedule
 
 ## Thursday | Oct. 10

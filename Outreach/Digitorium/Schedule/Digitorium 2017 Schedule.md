@@ -1,3 +1,8 @@
+---
+title: Digitorium 2017 Schedule
+parent: Schedule
+---
+
 # Digitorium 2017 Schedule
 
 ## Thursday | March 2

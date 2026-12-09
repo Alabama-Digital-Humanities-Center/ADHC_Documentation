@@ -1,3 +1,8 @@
+---
+title: Digitorium 2019 CFP
+parent: CFP
+---
+
 # Digitorium 2019 CFP
 
 **Event:** Digitorium Digital Humanities Conference  

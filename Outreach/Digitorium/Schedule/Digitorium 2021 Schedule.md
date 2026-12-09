@@ -1,3 +1,8 @@
+---
+title: Digitorium 2021 Schedule
+parent: Schedule
+---
+
 # Digitorium 2021 Schedule
 
 ## Thursday | Oct. 7

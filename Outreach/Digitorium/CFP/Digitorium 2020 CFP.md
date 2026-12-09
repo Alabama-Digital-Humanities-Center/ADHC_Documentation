@@ -1,3 +1,10 @@
+---
+title: Digitorium 2020 CFP
+parent: CFP
+---
+
+# Digitorium 2020 CFP
+
 TUSCALOOSA, Ala. – University of Alabama Libraries and the Alabama Digital Humanities Center are hosting the sixth annual Digitorium conference on Oct. 1-3.
 
 Digitorium encourages people who work on digital projects around the world to engage with other practitioners on digital research, methods and pedagogy, according UA Libraries. Though Digitorium was founded to showcase the field of digital humanities, it does not exclude other disciplines.

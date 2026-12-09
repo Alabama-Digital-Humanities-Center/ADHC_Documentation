@@ -1,3 +1,7 @@
+---
+title: Digitorium 2018 Plenary
+parent: Plenary
+---
 # Digitorium 2018 Plenary
 
 Dr. Bryan Carter, University of Arizona

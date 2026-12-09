@@ -1,3 +1,9 @@
+---
+title: Digitorium 2022 CFP
+parent: CFP
+---
+
+# Digitorium 2022 CFP
 
 We’re very excited to invite proposals for Digitorium 2022, a multi-disciplinary Digital Humanities conference held at The University of Alabama and online from October 13-15th, 2022. We seek proposals from a range of digital humanities researchers, including those who are brand new to the field, graduate students, practitioners, and experienced scholars.
 

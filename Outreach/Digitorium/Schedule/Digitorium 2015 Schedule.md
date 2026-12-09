@@ -1,3 +1,8 @@
+---
+title: Digitorium 2015 Schedule
+parent: Schedule
+---
+
 # Digitorium 2015 Schedule
 
 ## Thursday | April 9

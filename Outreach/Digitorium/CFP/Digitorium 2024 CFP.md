@@ -1,3 +1,10 @@
+---
+title: Digitorium 2024 CFP
+parent: CFP
+---
+
+# Digitorium 2024 CFP
+
 # Call for Proposals | Digitorium 2024| September 12-14 
 
 Digitorium returns with energy and optimism. This year, Digitorium asks you to ENGAGE! We want to use this conference to inspire each other, to teach each other, and to celebrate each other in our work as Digital Humanists. We encourage submissions that ask big questions, present puzzles for problem-solving, and share outside of the box ideas. Together, we engage Digital Humanities for a brighter future!

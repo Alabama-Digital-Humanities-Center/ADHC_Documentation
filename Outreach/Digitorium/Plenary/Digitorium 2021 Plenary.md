@@ -1,3 +1,8 @@
+---
+title: Digitorium 2021 Plenary
+parent: Plenary
+---
+
 # Digitorium 2021 Plenary
 
 Eric Gonzaba, Ph.D

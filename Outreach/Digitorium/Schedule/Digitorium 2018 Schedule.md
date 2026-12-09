@@ -1,3 +1,8 @@
+---
+title: Digitorium 2018 Schedule
+parent: Schedule
+---
+
 # Digitorium 2018 Schedule
 
 ## Thursday | Oct. 4

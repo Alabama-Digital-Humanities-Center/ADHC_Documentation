@@ -1,3 +1,10 @@
+---
+title: Digitorium 2021 CFP
+parent: CFP
+---
+
+# Digitorium 2021 CFP
+
 The annual multidisciplinary digital humanities conference held at the University of Alabama Libraries, Digitorium, invites proposals for the 2021 conference to take place October 7-9, 2021. From the call for papers:
 
 We seek proposals from a range of people including those who are brand new in the field of digital humanities, experienced scholars, practitioners, students, and anybody in-between to create an inclusive environment where everybody can learn something from each other. Proposals should demonstrate how we as digital humanists can engage with communities and our scholarship in new and innovative ways using digital methods.

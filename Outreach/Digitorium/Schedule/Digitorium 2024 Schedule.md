@@ -1,3 +1,8 @@
+---
+title: Digitorium 2024 Schedule
+parent: Schedule
+---
+
 # Digitorium 2024 Schedule
 
 ## Thursday | Sept. 12
