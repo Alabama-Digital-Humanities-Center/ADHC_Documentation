@@ -1,3 +1,4 @@
+title: ADHC Documentation
 theme: just-the-docs
 nav_enabled: true
 relative_links:
@@ -5,3 +6,9 @@ relative_links:
   collections: true
 include:
   - README.md
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
