@@ -1,5 +1,6 @@
 ---
 title: Episode Index
+layout: default
 ---
 
 # Episode Index
