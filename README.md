@@ -1,3 +1,10 @@
+---
+title: Home
+layout: home
+nav_order: 1
+permalink: /
+---
+
 # Alabama Digital Humantities Center
 
 Site Link: [https://alabama-digital-humanities-center.github.io/ADHC_Documentation/](https://alabama-digital-humanities-center.github.io/ADHC_Documentation/)
