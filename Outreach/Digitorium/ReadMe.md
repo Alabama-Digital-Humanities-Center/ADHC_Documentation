@@ -1,7 +1,6 @@
 ---
 title: Digitorium
 parent: Outreach
-has_children: true
 ---
 
 # Digitorium
